@@ -1,0 +1,8 @@
+object main: Tmain
+  Left = 414
+  Height = 585
+  Top = 142
+  Width = 927
+  Caption = 'main'
+  LCLVersion = '4.8.0.0'
+end

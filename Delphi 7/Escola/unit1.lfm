@@ -1,0 +1,78 @@
+object Form1: TForm1
+  Left = 300
+  Height = 167
+  Top = 168
+  Width = 506
+  Caption = 'Form1'
+  ClientHeight = 167
+  ClientWidth = 506
+  LCLVersion = '4.8.0.0'
+  OnCreate = FormCreate
+  object btn_logar: TButton
+    Left = 144
+    Height = 25
+    Top = 112
+    Width = 75
+    Caption = 'Logar'
+    Font.Color = clMenuHighlight
+    ParentFont = False
+    TabOrder = 0
+    OnClick = btn_logarClick
+  end
+  object lb_titulo: TLabel
+    Left = 144
+    Height = 35
+    Top = 0
+    Width = 200
+    Caption = 'Bem vindo | Login'
+    Font.Height = 35
+    ParentFont = False
+  end
+  object btn_limpar: TButton
+    Left = 264
+    Height = 25
+    Top = 112
+    Width = 75
+    Caption = 'Limpar'
+    TabOrder = 1
+    OnClick = btn_limparClick
+  end
+  object ed_usuario: TEdit
+    Left = 136
+    Height = 23
+    Top = 40
+    Width = 216
+    TabOrder = 2
+    Text = 'Usuario'
+    OnChange = ed_usuarioChange
+  end
+  object ed_senha: TEdit
+    Left = 136
+    Height = 23
+    Top = 72
+    Width = 216
+    TabOrder = 3
+    Text = 'Senha'
+    OnChange = ed_usuarioChange
+  end
+  object MySQL80Connection1: TMySQL80Connection
+    Connected = False
+    LoginPrompt = False
+    KeepConnection = False
+    SkipLibraryVersionCheck = False
+    Left = 428
+    Top = 68
+  end
+  object SQLQuery1: TSQLQuery
+    FieldDefs = <>
+    Params = <>
+    Macros = <>
+    Left = 428
+    Top = 32
+  end
+  object SQLTransaction1: TSQLTransaction
+    Active = False
+    Left = 428
+    Top = 120
+  end
+end

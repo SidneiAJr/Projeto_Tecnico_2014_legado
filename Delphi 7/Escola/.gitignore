@@ -1,0 +1,14 @@
+# gerados na compilação
+lib/
+backup/
+*.exe
+*.o
+*.ppu
+*.res
+*.lps
+
+# DLLs do MySQL
+*.dll
+
+# senha do banco
+config.ini
